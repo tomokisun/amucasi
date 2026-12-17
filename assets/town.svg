@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="184" viewBox="0 0 400 184" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="star" stroke="#e1e2fb" stroke-width="2">
+      <path d="M0-4V4M-4 0H4"/>
+    </g>
+    <g id="tree" stroke="#17182e" stroke-width="3">
+      <path fill="#a6a9ff" d="M0 0c-10 0-15-7-13-16 2-10 7-23 13-23s11 13 13 23C15-7 10 0 0 0Z"/>
+      <path d="M0-21V14M-5-14l5 5"/>
+    </g>
+    <g id="panes" fill="#a6a9ff">
+      <rect width="6" height="8" rx="1"/>
+      <rect x="12" width="6" height="8" rx="1"/>
+      <rect y="15" width="6" height="8" rx="1"/>
+      <rect x="12" y="15" width="6" height="8" rx="1"/>
+    </g>
+    <g id="awning" stroke="#17182e" stroke-width="2.5">
+      <path d="M0 0h22v7a11 11 0 0 1-22 0Z"/>
+    </g>
+  </defs>
+
+  <g fill="#a6a9ff">
+    <circle cx="74" cy="44" r="2"/><circle cx="175" cy="63" r="2"/>
+    <circle cx="302" cy="20" r="2"/><circle cx="366" cy="70" r="2"/>
+  </g>
+  <use href="#star" x="40" y="77"/><use href="#star" x="160" y="25"/>
+  <use href="#star" x="328" y="53"/>
+
+  <g stroke="#a6a9ff" stroke-width="3">
+    <path d="M109 12v28m-4 0h8l3 40h-14zM103 86q-3 34-30 76m42-76q3 34 30 76M96 116h26m-16-26 14 24m-8-24-14 24m-5 13 40 28m-8-28-40 28"/>
+    <path d="M98 79h22v8H98zm-6 37h34v7H92z" fill="#a6a9ff"/>
+  </g>
+  <path d="M8 184v-61h22V98h38v53h24v-16h24v14h16V99h21V81h32v49h78V97h27V76h35v41h30v-13h28v80Z" fill="#41448a"/>
+  <path d="M34 109h26m-26 10h26m-26 10h26m90-20v40m11-58v58m11-58v58m182-21h20m-20 9h20" stroke="#686d8e" stroke-width="4"/>
+  <path d="M0 184v-42h42v15h18v-29h39v30h24v-38h33v64m158 0v-43h10V93h30v61h18v-22h28v52" fill="#3436c4"/>
+  <use href="#panes" x="11" y="151"/><use href="#panes" x="69" y="137"/>
+  <use href="#panes" x="330" y="103"/><use href="#panes" x="330" y="133"/>
+
+  <g stroke="#17182e" stroke-width="3">
+    <path d="M114 184v-48a6 6 0 0 1 6-6h52" />
+    <rect x="132" y="126" width="20" height="9" rx="4.5" fill="#e1e2fb"/>
+    <rect x="178" y="61" width="138" height="126" rx="5" fill="#e1e2fb"/>
+    <rect x="172" y="55" width="150" height="12" rx="4" fill="#a6a9ff"/>
+    <rect x="215" y="29" width="64" height="50" rx="18" fill="#3436c4"/>
+    <rect x="224" y="40" width="46" height="28" rx="14" fill="#22236e" stroke="#ffc531"/>
+    <rect x="230" y="46" width="34" height="16" rx="8" stroke="#e1e2fb" stroke-width="2" stroke-dasharray="3 4"/>
+    <rect x="188" y="109" width="72" height="56" rx="4" fill="#a6a9ff"/>
+    <path d="m199 147 22-22m-12 26 10-10m12-4 12-12" stroke="#e1e2fb" stroke-width="5"/>
+    <path d="M224 118v46"/>
+    <rect x="184" y="164" width="80" height="8" rx="3" fill="#3436c4"/>
+    <path d="M271 184v-67h34v67" fill="#3436c4"/>
+    <rect x="278" y="125" width="20" height="32" rx="2" fill="#a6a9ff"/>
+    <path d="M279 165v6" stroke="#fff"/>
+    <path d="M180 85h134l10 19H170Z" fill="#ffc531"/>
+    <path d="m198 86-6 18h22l4-18zm39 0-1 18h22l-1-18zm39 0 4 18h22l-6-18z" stroke="none" fill="#fff"/>
+    <use href="#awning" x="170" y="104" fill="#ffc531"/>
+    <use href="#awning" x="192" y="104" fill="#fff"/>
+    <use href="#awning" x="214" y="104" fill="#ffc531"/>
+    <use href="#awning" x="236" y="104" fill="#fff"/>
+    <use href="#awning" x="258" y="104" fill="#ffc531"/>
+    <use href="#awning" x="280" y="104" fill="#fff"/>
+    <use href="#awning" x="302" y="104" fill="#ffc531"/>
+  </g>
+  <use href="#tree" x="157" y="171"/><use href="#tree" x="334" y="170"/>
+</svg>
