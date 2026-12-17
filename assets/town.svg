@@ -41,8 +41,25 @@
     <rect x="178" y="61" width="138" height="126" rx="5" fill="#e1e2fb"/>
     <rect x="172" y="55" width="150" height="12" rx="4" fill="#a6a9ff"/>
     <rect x="215" y="29" width="64" height="50" rx="18" fill="#3436c4"/>
-    <rect x="224" y="40" width="46" height="28" rx="14" fill="#22236e" stroke="#ffc531"/>
-    <rect x="230" y="46" width="34" height="16" rx="8" stroke="#e1e2fb" stroke-width="2" stroke-dasharray="3 4"/>
+    <g transform="translate(222 29) scale(.5)" stroke="none" fill="#22236e">
+      <defs>
+        <path id="pin" d="M26.19 71A36 36 0 1 1 73.81 71L51.984 90.25A3 3 0 0 1 48.016 90.25Z"/>
+        <rect id="window" width="4.5" height="3.75" rx=".75"/>
+      </defs>
+      <use href="#pin" y="3"/>
+      <use href="#pin" fill="#ffc531"/>
+      <circle cx="50" cy="44" r="32.25" fill="none" stroke="#22236e" stroke-width="7.5" pathLength="360" stroke-dasharray="17 28" stroke-dashoffset="-14" stroke-linecap="butt"/>
+      <circle cx="50" cy="44" r="24.5"/>
+      <g fill="#ffc531">
+        <rect x="33" y="40" width="9" height="15" rx="1.5"/>
+        <rect x="44.5" y="27" width="11" height="28" rx="1.5"/>
+        <rect x="58" y="33.5" width="9" height="21.5" rx="1.5"/>
+        <rect x="32" y="52" width="36" height="4" rx="2"/>
+      </g>
+      <use href="#window" x="35.25" y="44"/>
+      <use href="#window" x="47.75" y="31"/><use href="#window" x="47.75" y="37.5"/><use href="#window" x="47.75" y="44"/>
+      <use href="#window" x="60.25" y="37.5"/><use href="#window" x="60.25" y="44"/>
+    </g>
     <rect x="188" y="109" width="72" height="56" rx="4" fill="#a6a9ff"/>
     <path d="m199 147 22-22m-12 26 10-10m12-4 12-12" stroke="#e1e2fb" stroke-width="5"/>
     <path d="M224 118v46"/>
